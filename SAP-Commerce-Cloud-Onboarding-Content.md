@@ -1,0 +1,31 @@
+# Where to start with Commerce Cloud
+
+SAP provides few websites, where you can find content about Commerce Cloud, depending what are you looking for.
+I would like to go through few links to show where to look for the knowledge.
+
+## By Product/Module
+
+### Composable Commerce (aka Spartacus)
+
+TODO
+
+### Commerce (Cloud Private, Cloud Public, On-prem)
+
+TODO
+
+## By Role
+
+### End User
+
+- SAP Microlearnings: Business End User Spartacus - https://microlearning.opensap.com/channel/Business%2BEnd%2BUser%2BSpartacus/178318191
+
+
+
+### Developer
+
+- SAP Microlearnings: Expert Spartacus - https://microlearning.opensap.com/channel/Expert%2BSpartacus/178318381
+
+
+## Where to else?
+
+Well, most of peers started to use ChatGPT to ask technical questions related to Commerce Cloud and it works quite well. I would recommend to head there first, as it is one-stop way of asking anything 🥇 
