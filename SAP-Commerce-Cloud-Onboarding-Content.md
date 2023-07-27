@@ -17,7 +17,8 @@ TODO
 
 ### End User
 
-- SAP Microlearnings: Business End User Spartacus - https://microlearning.opensap.com/channel/Business%2BEnd%2BUser%2BSpartacus/178318191
+- [SAP Microlearnings: Business End User Spartacus (public)](https://microlearning.opensap.com/channel/Business%2BEnd%2BUser%2BSpartacus/178318191)
+- [SAP Commerce Cloud Onboarding (public)](https://support.sap.com/en/product/onboarding-resource-center/commerce.html)
 
 
 
