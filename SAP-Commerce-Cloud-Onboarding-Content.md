@@ -17,6 +17,10 @@ TODO
 
 ### End User
 
+- [SAP Learning Hub (SAP account required)](https://learninghub.sap.com). Here you can find learning journeys:
+
+  - [SAP Commerce Cloud - for Business Users](https://learning-journeys-prod.cfapps.eu10.hana.ondemand.com/#/learning-journeys/learningJourney/500971237a261014ad96ccae97dbef8f)
+
 - [SAP Microlearnings: Business End User Spartacus (public)](https://microlearning.opensap.com/channel/Business%2BEnd%2BUser%2BSpartacus/178318191)
 - [SAP Commerce Cloud Onboarding (public)](https://support.sap.com/en/product/onboarding-resource-center/commerce.html) website is kind of static, where you can find list of PDFs (sic!) with links to other sites, where to look for what.
 
